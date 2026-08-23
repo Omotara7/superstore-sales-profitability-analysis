@@ -102,3 +102,24 @@ Interactive slicers allow users to filter the analysis by year, region, category
 
 ![Superstore Dashboard](dashboardd.png)
 
+## Advanced Analysis
+
+The project was extended through advanced analysis of the Sample Superstore
+dataset. The analysis investigates sales and profit trends, category and
+product profitability, regional performance, customer segments and the
+relationship between discounts and profit.
+
+### Key Business Problems Identified
+
+- High sales but low profitability in Furniture
+- Loss-making Furniture Bookcases products
+- Regional underperformance
+
+### Key Recommendations
+
+- Review Furniture pricing and discount strategies
+- Investigate loss-making products
+- Improve performance in underperforming regions
+- Monitor discounts to protect profitability
+
+[View Advanced Analysis](./Advanced-Analysis/)
